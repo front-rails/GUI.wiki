@@ -59,8 +59,8 @@ At its core, your application needs to allow users to ask questions, give answer
   * [ ] Answers with more support should appear closer to the top of the list (when viewing a single Question).
 * [ ] Askers -- Members who have asked a Question -- can select an Answer as "accepted", so that they can share with others which Answer worked best for them.
   * [ ] An Answer that is "accepted" should _always_ appear at the top of the list.
-* [ ] Anyone (Members and Visitors) can view Questions, Answers and Votes, so that they can see the activity on the site.
-  * [ ] The main page of the site should show "Top Questions", at least.
+* [X] Anyone (Members and Visitors) can view Questions, Answers and Votes, so that they can see the activity on the site.
+  * [X] The main page of the site should show "Top Questions", at least.
   * [ ] Each Question should have [a permalink](https://en.wikipedia.org/wiki/Permalink) that can be shared.
   * [ ] The number of Votes and Answers for each Question should appear in any list view.
 * [ ] Anyone can search for Questions and Answers, so that they can find them faster and more easily.
