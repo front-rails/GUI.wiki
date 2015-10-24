@@ -29,3 +29,5 @@ GET /answers/id - Show an answer's info
 PATCH /answers/id - Update an answer's info
 
 DELETE /answers/id - Destroy an answer
+
+![Public Segments](https://www.lucidchart.com/publicSegments/view/156cdd3c-a8a2-4869-bd2f-04afb94d2978/image.png)
