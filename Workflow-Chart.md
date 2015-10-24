@@ -1,0 +1,1 @@
+![Workflow Chart](https://slack-files.com/files-tmb/T09R1TK9Q-F0D50PGGH-7b4bf9ee35/front-rails-workflow_1024.png)
