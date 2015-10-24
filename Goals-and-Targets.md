@@ -63,9 +63,9 @@ At its core, your application needs to allow users to ask questions, give answer
   * [X] The main page of the site should show "Top Questions", at least.
   * [ ] Each Question should have [a permalink](https://en.wikipedia.org/wiki/Permalink) that can be shared.
   * [ ] The number of Votes and Answers for each Question should appear in any list view.
-* [ ] Anyone can search for Questions and Answers, so that they can find them faster and more easily.
-  * [ ] Search results should be ranked by quality.
-  * [ ] Results in the list should contain the number of Votes and Answers.
+* [X] Anyone can search for Questions and Answers, so that they can find them faster and more easily.
+  * [X] Search results should be ranked by quality.
+  * [X] Results in the list should contain the number of Votes and Answers.
 
 ## Hard Mode
 
